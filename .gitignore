@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Frontend
+node_modules/
+.next/
+dist/
+
+# Machine learning
+*.pkl
+*.joblib
+*.pth
+*.pt
+*.onnx
+mlruns/
+artifacts/
+
+# Local datasets
+datasets/raw/
+datasets/processed/
+
+# IDE
+.vscode/
+.idea/
+
+# System
+.DS_Store
+*.log
