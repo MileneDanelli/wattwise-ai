@@ -6,9 +6,7 @@
 
 ## Resume here
 
-Exercise 01A is open. Read the signature of `calculate_total_consumption` in [energy.py](backend/src/wattwise/energy.py). Each value is energy used in a separate hour, in kWh. Explain the input and output types, predict the total for `[0.5, 1.25, 0.75]` and propose what should happen for `[]`. Give a reason. No code yet.
-
-After discussing the answer, write a first pytest test for the total. Leave average and peak for later.
+Exercise 01D. For three hourly readings [1.0, 0.0, 5.0], calculate the average and peak. Explain why the zero counts.
 
 ## Weekly tracker
 
@@ -32,15 +30,20 @@ After discussing the answer, write a first pytest test for the total. Leave aver
 
 ### Review checklist
 
-- [ ] Explain the function signature and agree on expected behavior for the total.
-- [ ] Show the first test failing, then passing after implementation.
+- [x] Explain the function signature and agree on expected behavior for the total.
+- [x] Show the first test failing, then passing after implementation. All three total tests went from failing to passing. Ruff passed. mypy still reports missing returns for average and peak.
 - [ ] Review all three functions and tests, including empty inputs.
 - [ ] Run Ruff, mypy and pytest. Explain what each checks.
 - [ ] Answer a new example independently and record feedback.
 
 **Concepts introduced** — Project environment and function type hints.  
-**Verified understanding** — Pending the first answer.  
-**Implementation review** — Pending student work.  
+**Verified understanding** — Milene identified the list element type and expected return type.  
+**Exercise 01A complete** — Milene calculated 2.5 kWh and explained why missing measurements should raise an error. She correctly identified that Python does not enforce type hints at runtime and mypy can flag an incompatible argument before execution.
+**Exercise 01B complete** — Milene explained the original `None` result, why an expected exception passes the test and which test would fail without validation. All three tests passed again.
+
+**Exercise 01C complete** — Milene identified the branch taken for each case and correctly predicted that an unhandled exception stops both prints. We reviewed how execution continues after a handled exception.
+
+**Exercise 01D** — The mentor implemented average and peak for equal intervals. Four new tests failed before implementation. All seven tests now pass, and Ruff and mypy passed. Understanding check pending.
 **Next lesson after review** — Week 01, Lesson 02, separating calculation rules from input handling.
 
 ## Future lesson entries
